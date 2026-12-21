@@ -2,18 +2,18 @@
 
 An independent website chatbot prototype for Bônedu, built by IZIRI.
 
-## Open the demo and find the tests
+## Open the demo and take a test inside the assistant
 
 **[OPEN THE INTERACTIVE DEMO (demo.html)](demo.html)**
 
-After opening the demo in your browser:
+The English and French tests now run directly inside the **Assistant chat**. There is no separate assessment tab.
 
-1. Click **Level assessment** in the navigation bar.
-2. Choose **Assess my English** or **Évaluer mon français**.
-3. Answer all 20 questions. Select an answer, then click **Check answer**.
-4. At the end, view your score and indicative level.
+1. Open the demo and stay in **Assistant**.
+2. Click **Take the English test** or **Take the French test** in the suggested prompts, or type “English test” / “French test”.
+3. Answer each question in the chat. Select an option, then click **Check answer** to see feedback and an explanation.
+4. Continue through all 20 questions to receive your score and indicative level.
 
-The assessment contains **20 English questions + 20 French questions** (40 questions total). The quiz is inside the interactive demo; it is not a separate file.
+There are **20 English questions + 20 French questions** (40 total).
 
 > If GitHub shows the HTML source instead of the working interface, download the file: open [demo.html](demo.html), click **Raw**, then press **Ctrl+S** and save it as `demo.html`. Open the saved file in Chrome or Firefox.
 
